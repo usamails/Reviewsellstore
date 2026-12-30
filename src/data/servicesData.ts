@@ -992,7 +992,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Bitcoin',
     symbol: 'BTC',
     network: 'Bitcoin Native (SegWit)',
-    address: 'bc1quckwjx8dscacalh606c8x2fuea3a3w884rzevk',
+    address: 'bc1q6crfcyc9j95xgmxfmedvyyfynqmpdg5347g7dw',
     badgeColor: 'bg-amber-100 text-amber-800 border-amber-300',
     isPopular: true
   },
@@ -1001,7 +1001,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Ethereum',
     symbol: 'ETH',
     network: 'ERC20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-300',
     isPopular: true
   },
@@ -1010,7 +1010,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Solana',
     symbol: 'SOL',
     network: 'Solana Native',
-    address: 'GZwc35H23Z4inSF46yihvnoHXUSvPuUzRU3SxihHmwoG',
+    address: '6qH4jjZkMdF5vmQvfw86d6cAJR8Nv9BFonzdBvEdi9Vk',
     badgeColor: 'bg-purple-100 text-purple-800 border-purple-300',
     isPopular: true
   },
@@ -1019,7 +1019,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Tether USDT',
     symbol: 'USDT',
     network: 'TRC20',
-    address: 'TFshfiXsqxNxeTaNMojzVjynTfdAgxatVG',
+    address: 'THgMnJT8yqzzbXxVo1eJmbnLWnXswv6wXh',
     badgeColor: 'bg-emerald-100 text-emerald-800 border-emerald-300',
     isPopular: true
   },
@@ -1028,7 +1028,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Tether USDT',
     symbol: 'USDT',
     network: 'ERC20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-teal-100 text-teal-800 border-teal-300'
   },
   {
@@ -1036,7 +1036,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Tether USDT',
     symbol: 'USDT',
     network: 'BEP20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-yellow-100 text-yellow-800 border-yellow-300'
   },
   {
@@ -1044,7 +1044,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'USD Coin',
     symbol: 'USDC',
     network: 'ERC20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-blue-100 text-blue-800 border-blue-300'
   },
   {
@@ -1052,7 +1052,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Binance Coin',
     symbol: 'BNB',
     network: 'BEP20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-amber-100 text-amber-800 border-amber-300'
   },
   {
@@ -1060,7 +1060,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Binance USD',
     symbol: 'BUSD',
     network: 'BEP20',
-    address: '0xF83739DBE20DCe5698c0150Ea1E1aBaA36f6F89D',
+    address: '0xA1118DDb3d624aF124A228ad972eC86feE3a69c4',
     badgeColor: 'bg-yellow-100 text-yellow-800 border-yellow-300'
   },
   {
@@ -1068,7 +1068,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'Litecoin',
     symbol: 'LTC',
     network: 'Litecoin Native',
-    address: 'ltc1qyxuhrmfyju7m97vtzs8pm2mg524vgxhkl8d54v',
+    address: 'ltc1q3kfuxau4h4xkhq3q7g9ydlrlrwaneynuzkf2kx',
     badgeColor: 'bg-slate-100 text-slate-800 border-slate-300'
   },
   {
@@ -1076,7 +1076,7 @@ export const CRYPTO_ADDRESSES: CryptoAddress[] = [
     name: 'TRON',
     symbol: 'TRX',
     network: 'TRC20',
-    address: 'TFshfiXsqxNxeTaNMojzVjynTfdAgxatVG',
+    address: 'THgMnJT8yqzzbXxVo1eJmbnLWnXswv6wXh',
     badgeColor: 'bg-rose-100 text-rose-800 border-rose-300'
   },
   {
